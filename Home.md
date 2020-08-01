@@ -6,6 +6,7 @@
 - C++: 
   - http://www.labri.fr/perso/nrougier/teaching/c++-crash-course/
   - https://stackoverflow.com/questions/6337294/creating-an-object-with-or-without-new (explicit delete on new)
+  - https://stackoverflow.com/questions/9181782/why-are-the-terms-automatic-and-dynamic-preferred-over-the-terms-stack-and
 - ECS Implementation: 
   - https://github.com/redxdev/ECS
   - https://github.com/skypjack/entt
