@@ -10,4 +10,6 @@
 - ECS Implementation: 
   - https://github.com/redxdev/ECS
   - https://github.com/skypjack/entt
-- ECS Concepts: http://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/
+- ECS Concepts: 
+  - http://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/
+  - https://austinmorlan.com/posts/entity_component_system/
