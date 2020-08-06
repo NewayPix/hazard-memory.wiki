@@ -14,3 +14,7 @@
 - ECS Concepts: 
   - http://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/
   - https://austinmorlan.com/posts/entity_component_system/
+- Collision Detection:
+   - http://www.jeffreythompson.org/collision-detection/circle-rect.php
+   - https://stackoverflow.com/questions/401847/circle-rectangle-collision-detection-intersection
+   - https://gamedevelopment.tutsplus.com/tutorials/collision-detection-using-the-separating-axis-theorem--gamedev-169
