@@ -4,6 +4,7 @@
   - https://wiki.libsdl.org/ 
   - https://lazyfoo.net/tutorials/SDL/
   - To lock FPS use SDL_RENDERER_PRESENTVSYNC at [SDL_CreateRenderer](https://wiki.libsdl.org/SDL_CreateRenderer)
+  - How to enable alpha blending mode on SDL: https://wiki.libsdl.org/SDL_SetRenderDrawBlendMode
 - C++: 
   - http://www.labri.fr/perso/nrougier/teaching/c++-crash-course/
   - https://stackoverflow.com/questions/6337294/creating-an-object-with-or-without-new (explicit delete on new)
